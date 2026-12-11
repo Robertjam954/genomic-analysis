@@ -2,11 +2,15 @@
 """
 fetch_molecular_data.py
 -----------------------
-cBioPortal REST API client for retrieving molecular/genomic data.
 
-retrieval using the cBioPortal public API (https://www.cbioportal.org/api)
+Linear and Nonlinear Effects on Breast Cancer Outcomes 
 
-"""
+Data:
+TCGA, Genie Biopharma Collaborative(BPC), & Memorial Sloan Ketting Cancer Center(MSK)
+
+Retrieved using from cBIOPortal  and Genimic Data Commons 
+
+""" 
 Study ID: TCGA, Genie BPC (2013-2018), and MSK
  
 Shape:
