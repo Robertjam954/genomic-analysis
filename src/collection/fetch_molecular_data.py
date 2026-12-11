@@ -4,27 +4,33 @@ fetch_molecular_data.py
 -----------------------
 cBioPortal REST API client for retrieving molecular/genomic data.
 
-Wraps the cBioPortal public API (https://www.cbioportal.org/api) to fetch
-molecular profiles, mutation data, and clinical attributes. Returns results
-as pandas DataFrames for downstream analysis.
+retrieval using the cBioPortal public API (https://www.cbioportal.org/api)
 
-Usage (CLI):
-    python src/collection/fetch_molecular_data.py \
-        --genes 672,675 \
-        --profiles brca_tcga_mrna \
-        --outdir data/raw
+"""
+Study ID: TCGA, Genie BPC (2013-2018), and MSK
+ 
+Shape:
+    rows:<>,
+    columns:
+    features:
+      categorical:
+      continuous or discrete: 
+    missing: 
 
-Usage (library):
-    from src.collection.fetch_molecular_data import fetch_molecular_data
-    df = fetch_molecular_data(
-        entrez_gene_ids=["672", "675"],
-        molecular_profile_ids=["brca_tcga_mrna"],
-    )
+Objectives:
+Assess the linear and nonlinear effects of features on breast cancer outcomes.
 
-Notes:
-    - The public cBioPortal API does not require an API key.
-    - For institutional instances, set CBIOPORTAL_URL in your .env file.
-    - Rate-limit-friendly: adds small delays between paginated requests.
+Analytical Steps:
+- Data retrieval and validation,
+- Data cleaning and feature derivation
+- EDA and Visualization,
+- Correlations and Associations,
+- Inferential Statistics
+
+
+Results:
+
+        
 """
 
 import argparse
